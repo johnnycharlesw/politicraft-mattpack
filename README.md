@@ -1,6 +1,6 @@
 # MattPack 1.21 — Politicraft Edition
 
-Overview
+## Overview
 - Fork of MattPack tailored for multiplayer servers with a primary focus on redstone debugging clarity.
 - Intentional design choice: ores (stone/deepslate variants) remain visually muted and unobtrusive. Mining readability is not a goal.
 - Emphasis is on unambiguous identification of redstone components, states, and utility blocks used in contraptions.
